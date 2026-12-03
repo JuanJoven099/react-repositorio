@@ -1,11 +1,12 @@
-import './App.css'
+
+import TarjetaCurso from './components/TarjetaCurso'
 
 function App() {
-
   return (
     <>
-     <h1>Catálogo SENA</h1>
-      <p>Proyecto base listo 🚀</p>
+      <h1>Catálogo SENA</h1>
+      <TarjetaCurso />
+      <footer>"ADSO 3314621 · CADPH Garzón".</footer>
     </>
   )
 }
