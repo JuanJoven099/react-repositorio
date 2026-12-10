@@ -1,9 +1,7 @@
-import Saludo from './components/Saludo';
-function App() {
+export default function Saludo({ nombre = 'aprendiz' }) {
   return (
-    <main>
-      <Saludo />
-    </main>
+    <h2 className="text-2xl font-bold text-slate-900">
+      Hola, {nombre} 👋
+    </h2>
   );
 }
-export default App;
