@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "nombre": "React desde cero",
+    "instructor": "Ing. Carolina Pérez",
+    "horas": 40,
+    "precio": 0,
+    "cupos": 18,
+    "categoria": "Frontend",
+    "activo": true,
+    "temas": ["JSX", "Componentes", "Props", "Estado"]
+  },
+  {
+    "id": 2,
+    "nombre": "JavaScript Moderno ES2024",
+    "instructor": "Ing. Carlos Méndez",
+    "horas": 48,
+    "precio": 0,
+    "cupos": 12,
+    "categoria": "Lenguajes",
+    "activo": true,
+    "temas": ["Arrow functions", "Promesas", "Async/Await", "Módulos"]
+  },
+  {
+    "id": 3,
+    "nombre": "Tailwind CSS Profesional",
+    "instructor": "Dis. Laura Gómez",
+    "horas": 30,
+    "precio": 0,
+    "cupos": 0,
+    "categoria": "Diseño UI",
+    "activo": true,
+    "temas": ["Utilidades", "Responsive", "Flex & Grid", "Componentes"]
+  },
+  {
+    "id": 4,
+    "nombre": "Node.js y Express API REST",
+    "instructor": "Ing. Andrés Rojas",
+    "horas": 60,
+    "precio": 85000,
+    "cupos": 9,
+    "categoria": "Backend",
+    "activo": true,
+    "temas": ["Express", "Rutas", "Middlewares", "JWT"]
+  },
+  {
+    "id": 5,
+    "nombre": "Bases de Datos con MongoDB",
+    "instructor": "Ing. Sofía Vargas",
+    "horas": 45,
+    "precio": 0,
+    "cupos": 15,
+    "categoria": "Datos",
+    "activo": true,
+    "temas": ["Documentos", "Consultas", "Agregaciones", "Mongoose"]
+  },
+  {
+    "id": 6,
+    "nombre": "Git y GitHub Colaborativo",
+    "instructor": "Ing. Héctor Toledo",
+    "horas": 24,
+    "precio": 0,
+    "cupos": 25,
+    "categoria": "Herramientas",
+    "activo": true,
+    "temas": ["Commits semánticos", "Ramas", "Pull Requests", "Merge"]
+  }
+]
