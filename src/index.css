@@ -1,3 +1,35 @@
-p {
-  color: red;
+@import "tailwindcss";
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer;
+  }
+
+  .btn-primario {
+    @apply bg-green-700 text-white hover:bg-green-800 focus:ring-green-600;
+  }
+
+  .btn-secundario {
+    @apply border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 focus:ring-slate-400;
+  }
+
+  .btn-peligro {
+    @apply bg-red-600 text-white hover:bg-red-700 focus:ring-red-500;
+  }
+
+  .tarjeta {
+    @apply rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold bg-slate-100 text-slate-700;
+  }
+
+  .badge.ok {
+    @apply bg-green-100 text-green-800;
+  }
+
+  .badge.agotado {
+    @apply bg-red-100 text-red-800;
+  }
 }
