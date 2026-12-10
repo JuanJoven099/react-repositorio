@@ -1,6 +1,16 @@
-export default function Boton({ children, variante = 'primario', ...props }) {
+export default function Boton({
+  children,
+  variante = 'primario',
+  className = '',
+  type = 'button',
+  ...props
+}) {
   return (
-    <button className={`btn btn-${variante}`} {...props}>
+    <button
+      type={type}
+      className={`btn btn-${variante} ${className}`.trim()}
+      {...props}
+    >
       {children}
     </button>
   );
